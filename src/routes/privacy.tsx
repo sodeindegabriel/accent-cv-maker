@@ -22,7 +22,7 @@ function PrivacyPage() {
 
           <div className="mb-10 border-b border-border pb-8">
             <h1 className="font-serif text-4xl text-foreground">Privacy Policy</h1>
-            <p className="mt-2 text-sm text-muted-foreground">Last updated: November 2026</p>
+            <p className="mt-2 text-sm text-muted-foreground">Last updated: December 2026</p>
           </div>
 
           <div className="space-y-10">
@@ -71,7 +71,7 @@ function PrivacyPage() {
                 <li>Improve our platform and services</li>
                 <li>Communicate with you about your CV and job opportunities</li>
               </ul>
-              <p className="mt-3">When you build a CV or cover letter, your answers are sent to Anthropic (our AI provider) to generate the text. Anthropic processes this data on our behalf under a data processing agreement and does not use it to train their models.</p>
+              <p className="mt-3">When you build a CV or cover letter, the answers you enter are sent to Anthropic (our AI provider, through its Claude API) only to generate the text you asked for. We do not use your CV or cover letter content to train or fine-tune AI models, and we do not allow our AI provider to. We do not use any other third-party AI service to process it.</p>
               <p className="mt-3 font-medium">We do NOT:</p>
               <ul className="mt-2 list-disc space-y-1 pl-5">
                 <li>Sell your data to third parties</li>
@@ -146,7 +146,7 @@ function PrivacyPage() {
               <p>We use the following third party services:</p>
               <ul className="mt-2 list-disc space-y-2 pl-5">
                 <li><span className="font-medium">Supabase:</span> our database and sign-in service, where your account, CVs and cover letters are stored.</li>
-                <li><span className="font-medium">Anthropic (Claude API):</span> to generate CV and cover letter content. Your data is sent to Anthropic under a data processing agreement.</li>
+                <li><span className="font-medium">Anthropic (Claude API):</span> to generate CV and cover letter text. Your data is sent to Anthropic only to produce that text. It is not used to train Anthropic's models, and Anthropic deletes API requests and responses automatically within 30 days under its commercial terms.</li>
                 <li><span className="font-medium">Vercel:</span> to host and deliver the website.</li>
                 <li><span className="font-medium">Resend:</span> to send emails such as sign-in codes and team invitations. They process the email address and the content of those emails.</li>
                 <li><span className="font-medium">EmailJS:</span> to send email notifications. The email address and message content pass through them.</li>
